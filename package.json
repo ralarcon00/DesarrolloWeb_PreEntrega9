@@ -1,0 +1,24 @@
+{
+  "name": "pre-entrega-8",
+  "version": "1.0.0",
+  "description": "Sitio web personal desarrollado a lo largo de los módulos de maquetación y desarrollo web. Cuenta con diseño responsivo, maquetación semántica, componentes interactivos y control de versiones con Git y GitHub.\r ## 🚀 Sitio publicado (GitHub Pages)\r Podés acceder a la versión en vivo del proyecto aquí:  \r 👉 [Ver Sitio Web en GitHub Pages](https://ralarcon00.github.io/DesarrolloWeb_PreEntrega5/)\r ---\r ## 🛠️ Tecnologías y herramientas\r - **HTML5:** Estructura semántica, accesibilidad y buenas prácticas de jerarquía.\r - **CSS3:** Maquetación moderna con Flexbox y CSS Grid (Mobile-First), pseudoclases interactivas (`:hover`, `:focus`, `:active`) y transiciones suaves.\r - **Bootstrap 5 (CDN):** Navbar responsiva con menú hamburguesa, Carousel de imágenes y Modal interactivo.\r - **Git & GitHub:** Control de versiones, flujo de trabajo con ramas (`feature/...`) y despliegue automatizado con GitHub Pages.\r ---\r ## 📁 Estructura del proyecto\r ```text\r ├── index.html\r ├── pages/\r │   ├── sobre-mi.html\r │   ├── proyectos.html\r │   ├── servicios.html\r │   └── contacto.html\r ├── styles/\r │   └── styles.css\r ├── img/\r └── README.md",
+  "homepage": "https://github.com/ralarcon00/DesarrolloWeb_PreEntrega8#readme",
+  "bugs": {
+    "url": "https://github.com/ralarcon00/DesarrolloWeb_PreEntrega8/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ralarcon00/DesarrolloWeb_PreEntrega8.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "g": "^2.0.1"
+  },
+  "devDependencies": {}
+}

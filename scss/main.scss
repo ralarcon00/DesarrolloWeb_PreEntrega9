@@ -1,0 +1,23 @@
+@use "utilities/variables";
+@use "utilities/mixins";
+@use "base/tipografia";
+@use "base/base";
+@use "layout/header";
+@use "layout/nav";
+@use "layout/footer";
+@use "components/cards";
+@use "components/buttons";
+
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,102 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+.card-section {
+  background-color: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: 24px;
+  margin: 1rem auto;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  @include flex-column;
+  gap: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  &:hover {
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.15);
+  }
+  @media (min-width: 1024px) {
+    max-width: 1000px;
+  }
+}
+.service-card {
+  background-color: $color-bg-service;
+  border-radius: $radius-md;
+  padding: 20px;
+  border-left: 4px solid $color-primary;
+  @include flex-column;
+  gap: 0.5rem;
+  transition: transform 0.3s ease, border-left-color 0.3s ease, box-shadow 0.3s ease;
+  &:hover {
+    transform: translateY(-4px);
+    border-left-color: #ffffff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  }
+  &:active {
+    transform: translateY(-1px);
+  }
+}
+// Grillas con CSS Grid
+.card-figma { grid-area: figma; }
+.card-frontend { grid-area: frontend; }
+.area-figma { grid-area: figma; }
+.area-frontend { grid-area: frontend; }
+.area-dispo { grid-area: disponibilidad; }
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "figma"
+    "frontend";
+  gap: 1.5rem;
+  width: 100%;
+  @media (min-width: 1024px) {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "figma frontend";
+    gap: 2rem;
+  }
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "figma"
+    "frontend"
+    "disponibilidad";
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 800px;
+  @media (min-width: 1024px) {
+    max-width: 1000px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "figma frontend"
+      "disponibilidad disponibilidad";
+    gap: 2rem;
+    .card-section {
+      margin: 0;
+      max-width: 100%;
+    }
+  }
+}
+.services-list {
+  list-style: disc;
+  padding-left: 2rem;
+  @include flex-column;
+  gap: 0.5rem;
+  color: $color-text-muted;
+}
+%card-base {
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card {
+  @extend %card-base;
+  background-color: #1e293b;
+  border-left: 4px solid #38bdf8;
+}
+.card-section {
+  @extend %card-base;
+  @include flex-center(column, 1.2rem);
+}

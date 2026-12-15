@@ -1,0 +1,38 @@
+@use "../utilities/variables" as *;
+.site-navbar {
+  background-color: $color-bg-header !important;
+  border-bottom: 1px solid $border-color-nav;
+  padding: 0.75rem 1rem;
+  .nav-link {
+    color: $color-text-muted !important;
+    font-weight: 600;
+    padding: 0.5rem 0.8rem;
+    border-radius: $radius-sm;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+    &:hover {
+      color: $color-primary !important;
+      background-color: rgba(56, 189, 248, 0.1);
+      transform: translateY(-2px);
+    }
+    &:focus {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+    &:active,
+    &.active {
+      color: $color-primary !important;
+      font-weight: 700;
+    }
+  }
+}
+.navbar-toggler {
+  border-color: rgba(56, 189, 248, 0.4) !important;
+  transition: border-color 0.3s ease, transform 0.2s ease;
+  &:hover {
+    border-color: $color-primary !important;
+    transform: scale(1.05);
+  }
+  &:focus {
+    box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.3) !important;
+  }
+}

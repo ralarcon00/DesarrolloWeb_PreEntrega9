@@ -1,0 +1,40 @@
+@use "../utilities/variables" as *;
+.custom-btn {
+  color: $color-primary !important;
+  border-color: $color-primary !important;
+  font-weight: 600;
+  padding: 0.6rem 1.4rem;
+  border-radius: $radius-md;
+  transition: $transition-fast;
+  &:hover {
+    background-color: $color-primary !important;
+    color: #0f172a !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(56, 189, 248, 0.35);
+  }
+  &:focus {
+    box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.4) !important;
+  }
+  &:active {
+    transform: translateY(0);
+  }
+}
+// Carousel de Bootstrap
+.carousel-custom-img {
+  height: 380px;
+  object-fit: cover;
+  border-radius: $radius-md;
+}
+.carousel-indicators {
+  [data-bs-target] {
+    background-color: $color-primary;
+    transition: opacity 0.3s ease, transform 0.2s ease;
+  }
+  .active {
+    transform: scale(1.2);
+  }
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
+}

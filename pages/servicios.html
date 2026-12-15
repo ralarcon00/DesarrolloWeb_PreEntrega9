@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Rodrigo Alarcón</title>
+    <!-- Google Fonts: Open Sans y Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS vía CDN (antes de styles.css) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <!-- Hoja de estilos externa propia -->
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <!-- Navbar responsiva de Bootstrap con menú hamburguesa -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+            <div class="container-fluid px-4">
+                <a class="navbar-brand brand-title" href="../index.html"><strong>Rodrigo Alarcón Corona | Portafolio</strong></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+                    <ul class="navbar-nav gap-2">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./sobre-mi.html">Sobre Mí</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./proyectos.html">Proyectos</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./servicios.html">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h1>Servicios</h1>
+
+        <!-- Contenedor con grilla de servicios (CSS Grid propio intacto) -->
+        <div class="services-grid">
+            <!-- Servicio 1: Maquetación y Prototipado -->
+            <section class="card-section area-figma">
+                <div class="service-card" data-aos="fade-up">
+                <article>
+                    <h2>Maquetación y Prototipado Web con Figma</h2>
+                    <p>Diseño y estructura visual previa antes de pasar a la fase de código, garantizando coherencia visual, usabilidad y claridad en la experiencia del usuario.</p>
+                    <ul class="services-list">
+                        <li>Diseño de wireframes de baja y alta fidelidad orientados a la experiencia de usuario (UX/UI).</li>
+                        <li>Creación de guías de estilo con paletas de color, jerarquías tipográficas y componentes reutilizables.</li>
+                        <li>Estructuración de flujos de interacción claros para validar ideas antes del desarrollo frontend.</li>
+                    </ul>
+                </article>
+                </div>
+            </section>
+
+            <!-- Servicio 2: Desarrollo Frontend -->
+            <section class="card-section area-frontend">
+                <div class="service-card" data-aos="fade-up">
+                <article>
+                    <h2>Desarrollo de Landing Pages Responsive con HTML5 y CSS3</h2>
+                    <p>Construcción de sitios estáticos optimizados, accesibles y adaptados a cualquier dispositivo móvil o de escritorio, cumpliendo con los estándares web modernos.</p>
+                    <ul class="services-list">
+                        <li>Estructura 100% semántica para favorecer la accesibilidad web y las buenas prácticas de SEO técnico.</li>
+                        <li>Maquetación limpia y modular mediante hojas de estilo CSS externas, sin estilos en línea ni IDs innecesarios.</li>
+                        <li>Diseño adaptable y fluido que asegura una lectura cómoda tanto en teléfonos como en computadoras.</li>
+                    </ul>
+                </article>
+                </div>
+            </section>
+
+            <!-- Estado de disponibilidad -->
+            <section class="card-section area-dispo">
+                <div class="service-card" data-aos="fade-up">
+                <article>
+                    <h2>Disponibilidad para Nuevos Proyectos</h2>
+                    <p>Actualmente me encuentro ampliando mi portafolio práctico mientras curso la Carrera de Desarrollo Full Stack, con disponibilidad para maquetaciones y páginas de presentación personal o comercial.</p>
+                    <figure class="media-figure">
+                        <img src="../img/coomingsoon.jpg" alt="Ilustración que representa proyectos web en desarrollo">
+                        <figcaption>Figura 1. Proyectos y servicios en constante expansión</figcaption>
+                    </figure>
+                    <div class="text-center mt-3">
+                        <!-- Botón interactivo para disparar componente Modal de Bootstrap -->
+                        <button type="button" class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#modalServicios">
+                            Consultar metodología de trabajo
+                        </button>
+                    </div>
+                </article>
+                </div>
+            </section>
+        </div>
+
+        <!-- Componente Modal de Bootstrap -->
+        <div class="modal fade" id="modalServicios" tabindex="-1" aria-labelledby="modalServiciosLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content modal-custom-content">
+                    <div class="modal-header border-secondary">
+                        <h3 class="modal-title fs-5" id="modalServiciosLabel">Metodología de Trabajo</h3>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-start">1. <strong>Definición:</strong> Análisis de requisitos y bocetado inicial.</p>
+                        <p class="text-start">2. <strong>Prototipado:</strong> Diseño interactivo en Figma.</p>
+                        <p class="text-start">3. <strong>Desarrollo:</strong> Maquetación semántica, responsive y optimizada.</p>
+                    </div>
+                    <div class="modal-footer border-secondary">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <h3>Todos los derechos reservados. 2026</h3>
+        <section>
+            <ul class="social-list">
+                <li>
+                    <img src="../img/instagram.png" alt="Icono de Instagram">
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </li>
+                <li>
+                    <img src="../img/facebook.png" alt="Icono de Facebook">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </li>
+                <li>
+                    <img src="../img/linkedin.png" alt="Icono de LinkedIn">
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </li>
+            </ul>
+        </section>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle vía CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: true,
+    duration: 800
+  });
+</script>
+</body>
+</html>
